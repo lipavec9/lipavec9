@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**lipavec9/lipavec9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hey
 
-Here are some ideas to get you started:
+💻 Computer Science Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- Interested in programming and technology.
+- Learning web development.
+
+### 🛠️ Currently Learning
+- HTML & CSS
+- Java
+- SQL and databases
+
+### 🎯 My Goals
+- Improve my programming skills.
+- Build interesting projects.
+- Explore software development.
+
+### ⚡ Fun Fact
+producing music! 🎧

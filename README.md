@@ -4,11 +4,11 @@
 
 💻 Computer Science Student
 
-### 🚀 About Me
+### 🚀🚀 About Me
 - Interested in programming and technology.
 - Learning web development.
 
-### 🛠️ Currently Learning
+### 🛠️🛠️Currently Learning
 - HTML & CSS
 - Java
 - SQL and databases
